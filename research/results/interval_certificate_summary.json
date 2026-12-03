@@ -1,0 +1,8 @@
+{
+  "curves": 9375,
+  "whole_affine_intervals": 109694,
+  "failures": 0,
+  "elapsed_seconds": 19.709735761000047,
+  "source_sha256": "75205036eb5ed17480b0e5a4c971a06d69a8f6729b5f9507138fdf934ebc3401",
+  "method": "Refine child coefficient intervals at every primitive affine crossing, then verify exact coefficient equality for the Bellman-selected line. Infinite tails are included."
+}

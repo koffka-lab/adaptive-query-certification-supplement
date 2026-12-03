@@ -1,0 +1,386 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "representation_benchmarks": [
+    {
+      "q": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 6,
+      "budget": 2,
+      "surcharge": "1",
+      "quota": {
+        "seconds": [
+          0.0009290950001741294,
+          0.0006082029995013727,
+          0.0006179179999890039
+        ],
+        "median_seconds": 0.0006179179999890039,
+        "peak_python_bytes": 38224,
+        "answer": "4"
+      },
+      "labelled_worlds": {
+        "seconds": [
+          0.0023572689988213824,
+          0.002197609999711858,
+          0.002214484999058186
+        ],
+        "median_seconds": 0.002214484999058186,
+        "peak_python_bytes": 85712,
+        "answer": "4"
+      }
+    },
+    {
+      "q": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "N": 8,
+      "budget": 2,
+      "surcharge": "1",
+      "quota": {
+        "seconds": [
+          0.0015471730002900586,
+          0.001380132000122103,
+          0.0014148640002531465
+        ],
+        "median_seconds": 0.0014148640002531465,
+        "peak_python_bytes": 72688,
+        "answer": "71/14"
+      },
+      "labelled_worlds": {
+        "seconds": [
+          0.010536790001424379,
+          0.008149856001182343,
+          0.00844433900056174
+        ],
+        "median_seconds": 0.00844433900056174,
+        "peak_python_bytes": 269320,
+        "answer": "71/14"
+      }
+    },
+    {
+      "q": [
+        2,
+        4,
+        2,
+        4
+      ],
+      "N": 10,
+      "budget": 2,
+      "surcharge": "1",
+      "quota": {
+        "seconds": [
+          0.0026390929997432977,
+          0.0028611560010176618,
+          0.0030866240012983326
+        ],
+        "median_seconds": 0.0028611560010176618,
+        "peak_python_bytes": 121920,
+        "answer": "181/30"
+      },
+      "labelled_worlds": {
+        "seconds": [
+          0.02190902499933145,
+          0.020058897000126308,
+          0.02023885699964012
+        ],
+        "median_seconds": 0.02023885699964012,
+        "peak_python_bytes": 698048,
+        "answer": "181/30"
+      }
+    }
+  ],
+  "curve_benchmarks": [
+    {
+      "q": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "N": 8,
+      "budget": 2,
+      "caps": [
+        "0",
+        "1/15",
+        "2/15",
+        "1/5",
+        "4/15",
+        "1/3",
+        "2/5",
+        "7/15",
+        "8/15",
+        "3/5",
+        "2/3",
+        "11/15",
+        "4/5",
+        "13/15",
+        "14/15",
+        "1",
+        "16/15",
+        "17/15",
+        "6/5",
+        "19/15",
+        "4/3",
+        "7/5",
+        "22/15",
+        "23/15",
+        "8/5",
+        "5/3",
+        "26/15",
+        "9/5",
+        "28/15",
+        "29/15",
+        "2"
+      ],
+      "segments": 2,
+      "full_curve": {
+        "seconds": [
+          0.024007816000448656,
+          0.02191077700081223,
+          0.02135993000047165
+        ],
+        "median_seconds": 0.02191077700081223,
+        "peak_python_bytes": null,
+        "answer": "(Fraction(18, 7), Fraction(284, 105), Fraction(298, 105), Fraction(104, 35), Fraction(326, 105), Fraction(68, 21), Fraction(118, 35), Fraction(368, 105), Fraction(382, 105), Fraction(132, 35), Fraction(82, 21), Fraction(424, 105), Fraction(146, 35), Fraction(452, 105), Fraction(466, 105), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7))"
+      },
+      "scalar_grid": {
+        "seconds": [
+          0.04474041399953421,
+          0.04707223500008695,
+          0.04284460700000636
+        ],
+        "median_seconds": 0.04474041399953421,
+        "peak_python_bytes": null,
+        "answer": "(Fraction(18, 7), Fraction(284, 105), Fraction(298, 105), Fraction(104, 35), Fraction(326, 105), Fraction(68, 21), Fraction(118, 35), Fraction(368, 105), Fraction(382, 105), Fraction(132, 35), Fraction(82, 21), Fraction(424, 105), Fraction(146, 35), Fraction(452, 105), Fraction(466, 105), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7), Fraction(32, 7))"
+      }
+    },
+    {
+      "q": [
+        2,
+        4,
+        3,
+        5
+      ],
+      "N": 12,
+      "budget": 2,
+      "caps": [
+        "0",
+        "1/15",
+        "2/15",
+        "1/5",
+        "4/15",
+        "1/3",
+        "2/5",
+        "7/15",
+        "8/15",
+        "3/5",
+        "2/3",
+        "11/15",
+        "4/5",
+        "13/15",
+        "14/15",
+        "1",
+        "16/15",
+        "17/15",
+        "6/5",
+        "19/15",
+        "4/3",
+        "7/5",
+        "22/15",
+        "23/15",
+        "8/5",
+        "5/3",
+        "26/15",
+        "9/5",
+        "28/15",
+        "29/15",
+        "2"
+      ],
+      "segments": 2,
+      "full_curve": {
+        "seconds": [
+          0.09290940599930764,
+          0.09304583999983151,
+          0.08914886899947305
+        ],
+        "median_seconds": 0.09290940599930764,
+        "peak_python_bytes": null,
+        "answer": "(Fraction(2042, 495), Fraction(2108, 495), Fraction(2174, 495), Fraction(448, 99), Fraction(2306, 495), Fraction(2372, 495), Fraction(2438, 495), Fraction(2504, 495), Fraction(514, 99), Fraction(2636, 495), Fraction(2702, 495), Fraction(2768, 495), Fraction(2834, 495), Fraction(580, 99), Fraction(2966, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495))"
+      },
+      "scalar_grid": {
+        "seconds": [
+          0.14745318900168058,
+          0.15041438499974902,
+          0.1559652180003468
+        ],
+        "median_seconds": 0.15041438499974902,
+        "peak_python_bytes": null,
+        "answer": "(Fraction(2042, 495), Fraction(2108, 495), Fraction(2174, 495), Fraction(448, 99), Fraction(2306, 495), Fraction(2372, 495), Fraction(2438, 495), Fraction(2504, 495), Fraction(514, 99), Fraction(2636, 495), Fraction(2702, 495), Fraction(2768, 495), Fraction(2834, 495), Fraction(580, 99), Fraction(2966, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495), Fraction(3032, 495))"
+      }
+    },
+    {
+      "q": [
+        2,
+        6,
+        3,
+        7
+      ],
+      "N": 16,
+      "budget": 2,
+      "caps": [
+        "0",
+        "1/15",
+        "2/15",
+        "1/5",
+        "4/15",
+        "1/3",
+        "2/5",
+        "7/15",
+        "8/15",
+        "3/5",
+        "2/3",
+        "11/15",
+        "4/5",
+        "13/15",
+        "14/15",
+        "1",
+        "16/15",
+        "17/15",
+        "6/5",
+        "19/15",
+        "4/3",
+        "7/5",
+        "22/15",
+        "23/15",
+        "8/5",
+        "5/3",
+        "26/15",
+        "9/5",
+        "28/15",
+        "29/15",
+        "2"
+      ],
+      "segments": 2,
+      "full_curve": {
+        "seconds": [
+          0.20996941100020194,
+          0.26222960599989165,
+          0.23521338299906347
+        ],
+        "median_seconds": 0.23521338299906347,
+        "peak_python_bytes": null,
+        "answer": "(Fraction(28, 5), Fraction(86, 15), Fraction(88, 15), Fraction(6, 1), Fraction(92, 15), Fraction(94, 15), Fraction(32, 5), Fraction(98, 15), Fraction(20, 3), Fraction(34, 5), Fraction(104, 15), Fraction(106, 15), Fraction(36, 5), Fraction(22, 3), Fraction(112, 15), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5))"
+      },
+      "scalar_grid": {
+        "seconds": [
+          0.346976946999348,
+          0.32957907499985595,
+          0.3246772250004142
+        ],
+        "median_seconds": 0.32957907499985595,
+        "peak_python_bytes": null,
+        "answer": "(Fraction(28, 5), Fraction(86, 15), Fraction(88, 15), Fraction(6, 1), Fraction(92, 15), Fraction(94, 15), Fraction(32, 5), Fraction(98, 15), Fraction(20, 3), Fraction(34, 5), Fraction(104, 15), Fraction(106, 15), Fraction(36, 5), Fraction(22, 3), Fraction(112, 15), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5), Fraction(38, 5))"
+      }
+    },
+    {
+      "q": [
+        2,
+        8,
+        3,
+        9
+      ],
+      "N": 20,
+      "budget": 2,
+      "caps": [
+        "0",
+        "1/15",
+        "2/15",
+        "1/5",
+        "4/15",
+        "1/3",
+        "2/5",
+        "7/15",
+        "8/15",
+        "3/5",
+        "2/3",
+        "11/15",
+        "4/5",
+        "13/15",
+        "14/15",
+        "1",
+        "16/15",
+        "17/15",
+        "6/5",
+        "19/15",
+        "4/3",
+        "7/5",
+        "22/15",
+        "23/15",
+        "8/5",
+        "5/3",
+        "26/15",
+        "9/5",
+        "28/15",
+        "29/15",
+        "2"
+      ],
+      "segments": 2,
+      "full_curve": {
+        "seconds": [
+          0.4051426719997835,
+          0.4217285249997076,
+          0.4433217160003551
+        ],
+        "median_seconds": 0.4217285249997076,
+        "peak_python_bytes": null,
+        "answer": "(Fraction(11388, 1615), Fraction(6962, 969), Fraction(35456, 4845), Fraction(12034, 1615), Fraction(36748, 4845), Fraction(37394, 4845), Fraction(2536, 323), Fraction(38686, 4845), Fraction(39332, 4845), Fraction(13326, 1615), Fraction(40624, 4845), Fraction(8254, 969), Fraction(13972, 1615), Fraction(42562, 4845), Fraction(43208, 4845), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615))"
+      },
+      "scalar_grid": {
+        "seconds": [
+          0.6871834520006814,
+          0.5798297309993359,
+          0.5479546079986903
+        ],
+        "median_seconds": 0.5798297309993359,
+        "peak_python_bytes": null,
+        "answer": "(Fraction(11388, 1615), Fraction(6962, 969), Fraction(35456, 4845), Fraction(12034, 1615), Fraction(36748, 4845), Fraction(37394, 4845), Fraction(2536, 323), Fraction(38686, 4845), Fraction(39332, 4845), Fraction(13326, 1615), Fraction(40624, 4845), Fraction(8254, 969), Fraction(13972, 1615), Fraction(42562, 4845), Fraction(43208, 4845), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615), Fraction(14618, 1615))"
+      }
+    }
+  ],
+  "policy_instances": 2304,
+  "policy_summary": {
+    "reactive_baseline": {
+      "strict_improvement_cases": 309,
+      "ties": 1995,
+      "worse_cases": 0,
+      "median_cost_reduction_percent": 0.0,
+      "maximum_cost_reduction_percent": 50.0,
+      "mean_cost_reduction_percent": 1.2115399684597523
+    },
+    "receding_one_token": {
+      "strict_improvement_cases": 269,
+      "ties": 2035,
+      "worse_cases": 0,
+      "median_cost_reduction_percent": 0.0,
+      "maximum_cost_reduction_percent": 50.0,
+      "mean_cost_reduction_percent": 1.1492164981626447
+    },
+    "commitment": {
+      "strict_improvement_cases": 1040,
+      "ties": 1264,
+      "worse_cases": 0,
+      "median_cost_reduction_percent": 0.0,
+      "maximum_cost_reduction_percent": 46.15384615384615,
+      "mean_cost_reduction_percent": 9.345471360912638
+    }
+  },
+  "failures": 0,
+  "source_sha256": "7b178782fc8f9fc87c5ea4e69881fd125a9ee462dabaeddc890100cf551b80fc"
+}

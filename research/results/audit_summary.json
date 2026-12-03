@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "baseline_price_states": 1875,
+    "forcing_budget_states": 1875,
+    "scalar_curve_comparisons": 65625,
+    "additional_rational_points": 85494,
+    "labelled_world_policy_pairs": 1584,
+    "one_positive_limit_checks": 9925,
+    "singleton_finite_checks": 6300
+  },
+  "failures": 0,
+  "elapsed_seconds": 500.14250084800005,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "source_sha256": {
+    "budget_game.py": "74e2818c8faafcf8327a1628e5ef611d7a748c35caa336b1e31b4cb2325d3459",
+    "run_audit.py": "d8d319e267b28b72e6cc7d04c5c63370649d8a761eaec974ffa21d2343129ca4"
+  },
+  "grid_rows": 9375,
+  "maximum_segments": 35
+}

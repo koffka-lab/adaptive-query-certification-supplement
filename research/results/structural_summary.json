@@ -1,0 +1,6 @@
+{
+  "sharp_cap_curves": 9375,
+  "unbounded_gap_states": 5616,
+  "strict_complementarity_comparisons": 332,
+  "disconnected_commitment_regions": 96
+}

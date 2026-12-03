@@ -1,0 +1,250 @@
+{
+  "summary": {
+    "reactive_A": {
+      "all": {
+        "instances": 2304,
+        "strict": 309,
+        "ties": 1995,
+        "worse": 0,
+        "mean_percent": 1.2115399684597523,
+        "median_percent": 0.0,
+        "max_percent": 50.0
+      },
+      "by_budget": {
+        "1": {
+          "instances": 768,
+          "strict": 6,
+          "ties": 762,
+          "worse": 0,
+          "mean_percent": 0.03862179487179487,
+          "median_percent": 0.0,
+          "max_percent": 5.6
+        },
+        "2": {
+          "instances": 768,
+          "strict": 114,
+          "ties": 654,
+          "worse": 0,
+          "mean_percent": 1.158078587835582,
+          "median_percent": 0.0,
+          "max_percent": 33.333333333333336
+        },
+        "3": {
+          "instances": 768,
+          "strict": 189,
+          "ties": 579,
+          "worse": 0,
+          "mean_percent": 2.4379195226718804,
+          "median_percent": 0.0,
+          "max_percent": 50.0
+        }
+      }
+    },
+    "reactive_B": {
+      "all": {
+        "instances": 2304,
+        "strict": 309,
+        "ties": 1995,
+        "worse": 0,
+        "mean_percent": 1.2115399684597523,
+        "median_percent": 0.0,
+        "max_percent": 50.0
+      },
+      "by_budget": {
+        "1": {
+          "instances": 768,
+          "strict": 6,
+          "ties": 762,
+          "worse": 0,
+          "mean_percent": 0.03862179487179487,
+          "median_percent": 0.0,
+          "max_percent": 5.6
+        },
+        "2": {
+          "instances": 768,
+          "strict": 114,
+          "ties": 654,
+          "worse": 0,
+          "mean_percent": 1.158078587835582,
+          "median_percent": 0.0,
+          "max_percent": 33.333333333333336
+        },
+        "3": {
+          "instances": 768,
+          "strict": 189,
+          "ties": 579,
+          "worse": 0,
+          "mean_percent": 2.4379195226718804,
+          "median_percent": 0.0,
+          "max_percent": 50.0
+        }
+      }
+    },
+    "reactive_residual": {
+      "all": {
+        "instances": 2304,
+        "strict": 221,
+        "ties": 2083,
+        "worse": 0,
+        "mean_percent": 0.5123258774766813,
+        "median_percent": 0.0,
+        "max_percent": 28.571428571428573
+      },
+      "by_budget": {
+        "1": {
+          "instances": 768,
+          "strict": 6,
+          "ties": 762,
+          "worse": 0,
+          "mean_percent": 0.03862179487179487,
+          "median_percent": 0.0,
+          "max_percent": 5.6
+        },
+        "2": {
+          "instances": 768,
+          "strict": 77,
+          "ties": 691,
+          "worse": 0,
+          "mean_percent": 0.4310480380985537,
+          "median_percent": 0.0,
+          "max_percent": 16.666666666666668
+        },
+        "3": {
+          "instances": 768,
+          "strict": 138,
+          "ties": 630,
+          "worse": 0,
+          "mean_percent": 1.0673077994596956,
+          "median_percent": 0.0,
+          "max_percent": 28.571428571428573
+        }
+      }
+    },
+    "one_intervention_A": {
+      "all": {
+        "instances": 2304,
+        "strict": 269,
+        "ties": 2035,
+        "worse": 0,
+        "mean_percent": 1.1492164981626447,
+        "median_percent": 0.0,
+        "max_percent": 50.0
+      },
+      "by_budget": {
+        "1": {
+          "instances": 768,
+          "strict": 0,
+          "ties": 768,
+          "worse": 0,
+          "mean_percent": 0.0,
+          "median_percent": 0.0,
+          "max_percent": 0.0
+        },
+        "2": {
+          "instances": 768,
+          "strict": 102,
+          "ties": 666,
+          "worse": 0,
+          "mean_percent": 1.0897177340516613,
+          "median_percent": 0.0,
+          "max_percent": 33.333333333333336
+        },
+        "3": {
+          "instances": 768,
+          "strict": 167,
+          "ties": 601,
+          "worse": 0,
+          "mean_percent": 2.357931760436273,
+          "median_percent": 0.0,
+          "max_percent": 50.0
+        }
+      }
+    },
+    "one_intervention_B": {
+      "all": {
+        "instances": 2304,
+        "strict": 269,
+        "ties": 2035,
+        "worse": 0,
+        "mean_percent": 1.1492164981626447,
+        "median_percent": 0.0,
+        "max_percent": 50.0
+      },
+      "by_budget": {
+        "1": {
+          "instances": 768,
+          "strict": 0,
+          "ties": 768,
+          "worse": 0,
+          "mean_percent": 0.0,
+          "median_percent": 0.0,
+          "max_percent": 0.0
+        },
+        "2": {
+          "instances": 768,
+          "strict": 102,
+          "ties": 666,
+          "worse": 0,
+          "mean_percent": 1.0897177340516613,
+          "median_percent": 0.0,
+          "max_percent": 33.333333333333336
+        },
+        "3": {
+          "instances": 768,
+          "strict": 167,
+          "ties": 601,
+          "worse": 0,
+          "mean_percent": 2.357931760436273,
+          "median_percent": 0.0,
+          "max_percent": 50.0
+        }
+      }
+    },
+    "one_intervention_residual": {
+      "all": {
+        "instances": 2304,
+        "strict": 191,
+        "ties": 2113,
+        "worse": 0,
+        "mean_percent": 0.45608831022331225,
+        "median_percent": 0.0,
+        "max_percent": 28.571428571428573
+      },
+      "by_budget": {
+        "1": {
+          "instances": 768,
+          "strict": 0,
+          "ties": 768,
+          "worse": 0,
+          "mean_percent": 0.0,
+          "median_percent": 0.0,
+          "max_percent": 0.0
+        },
+        "2": {
+          "instances": 768,
+          "strict": 67,
+          "ties": 701,
+          "worse": 0,
+          "mean_percent": 0.3665168411773783,
+          "median_percent": 0.0,
+          "max_percent": 16.666666666666668
+        },
+        "3": {
+          "instances": 768,
+          "strict": 124,
+          "ties": 644,
+          "worse": 0,
+          "mean_percent": 1.0017480894925586,
+          "median_percent": 0.0,
+          "max_percent": 28.571428571428573
+        }
+      }
+    }
+  },
+  "failures": 0,
+  "sources": {
+    "revised_controls.py": "858017e067025b0746ca192a8e11b7cc9790b86676d3e204362d07623ec81db9",
+    "certification_policy.py": "db942ebadfe28b3be9c8f69c244086ae3399777568b557f95bb927a475d983cc",
+    "budget_game.py": "74e2818c8faafcf8327a1628e5ef611d7a748c35caa336b1e31b4cb2325d3459"
+  }
+}

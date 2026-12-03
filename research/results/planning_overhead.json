@@ -1,0 +1,264 @@
+{
+  "protocol": "Unit prices, budget three, surcharge one. Three repetitions; cold time for responses to wait/attack A/attack B together, then 100 repetitions of these three already-cached decisions. No record-list session copying.",
+  "cases": [
+    {
+      "q": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "budget": 3,
+      "cap": "1",
+      "mode": "reactive",
+      "cold_three_announcements_seconds": [
+        0.0002524390001781285,
+        0.00020012000095448457,
+        0.00021243899936962407
+      ],
+      "median_cold_seconds": 0.00021243899936962407,
+      "warm_seconds_per_decision": [
+        1.4676430000690743e-05,
+        1.5335016663205654e-05,
+        1.4789843335165643e-05
+      ],
+      "median_warm_seconds": 1.4789843335165643e-05,
+      "responses": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "q": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "budget": 3,
+      "cap": "1",
+      "mode": "one_intervention",
+      "cold_three_announcements_seconds": [
+        0.003966166999816778,
+        0.003911724999852595,
+        0.0038255149993347004
+      ],
+      "median_cold_seconds": 0.003911724999852595,
+      "warm_seconds_per_decision": [
+        2.1049653332738673e-05,
+        2.007869000105226e-05,
+        2.1317123331148953e-05
+      ],
+      "median_warm_seconds": 2.1049653332738673e-05,
+      "responses": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "q": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "budget": 3,
+      "cap": "1",
+      "mode": "exact",
+      "cold_three_announcements_seconds": [
+        0.010439401999974507,
+        0.011066957000366529,
+        0.011255511000854312
+      ],
+      "median_cold_seconds": 0.011066957000366529,
+      "warm_seconds_per_decision": [
+        2.225156666706122e-05,
+        2.1781023333460327e-05,
+        2.2472900000138906e-05
+      ],
+      "median_warm_seconds": 2.225156666706122e-05,
+      "responses": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "q": [
+        1,
+        4,
+        2,
+        2
+      ],
+      "budget": 3,
+      "cap": "1",
+      "mode": "reactive",
+      "cold_three_announcements_seconds": [
+        0.0002154950016119983,
+        0.0001944129999174038,
+        0.0002610829997138353
+      ],
+      "median_cold_seconds": 0.0002154950016119983,
+      "warm_seconds_per_decision": [
+        1.55503666610457e-05,
+        1.49213199983933e-05,
+        1.5363683329875735e-05
+      ],
+      "median_warm_seconds": 1.5363683329875735e-05,
+      "responses": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "q": [
+        1,
+        4,
+        2,
+        2
+      ],
+      "budget": 3,
+      "cap": "1",
+      "mode": "one_intervention",
+      "cold_three_announcements_seconds": [
+        0.004181791000519297,
+        0.004350324999904842,
+        0.004373030000351719
+      ],
+      "median_cold_seconds": 0.004350324999904842,
+      "warm_seconds_per_decision": [
+        2.1110946666643333e-05,
+        2.1720996664953417e-05,
+        2.250023999901411e-05
+      ],
+      "median_warm_seconds": 2.1720996664953417e-05,
+      "responses": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "q": [
+        1,
+        4,
+        2,
+        2
+      ],
+      "budget": 3,
+      "cap": "1",
+      "mode": "exact",
+      "cold_three_announcements_seconds": [
+        0.012089659001503605,
+        0.011753591999877244,
+        0.013065036999250879
+      ],
+      "median_cold_seconds": 0.012089659001503605,
+      "warm_seconds_per_decision": [
+        2.1364830002615537e-05,
+        2.003062000464221e-05,
+        2.1348003331998675e-05
+      ],
+      "median_warm_seconds": 2.1348003331998675e-05,
+      "responses": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "q": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "budget": 3,
+      "cap": "1",
+      "mode": "reactive",
+      "cold_three_announcements_seconds": [
+        0.002474397999321809,
+        0.002386816999205621,
+        0.0023642020005354425
+      ],
+      "median_cold_seconds": 0.002386816999205621,
+      "warm_seconds_per_decision": [
+        1.577397000194954e-05,
+        1.5545290001076258e-05,
+        1.6179549996498583e-05
+      ],
+      "median_warm_seconds": 1.577397000194954e-05,
+      "responses": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "q": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "budget": 3,
+      "cap": "1",
+      "mode": "one_intervention",
+      "cold_three_announcements_seconds": [
+        0.0774444360013149,
+        0.07799288400019577,
+        0.07736539899997297
+      ],
+      "median_cold_seconds": 0.0774444360013149,
+      "warm_seconds_per_decision": [
+        2.1899033332980857e-05,
+        2.1519496664647403e-05,
+        2.675316332897637e-05
+      ],
+      "median_warm_seconds": 2.1899033332980857e-05,
+      "responses": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "q": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "budget": 3,
+      "cap": "1",
+      "mode": "exact",
+      "cold_three_announcements_seconds": [
+        0.43937247899884824,
+        0.4019876860002114,
+        0.3929646300002787
+      ],
+      "median_cold_seconds": 0.4019876860002114,
+      "warm_seconds_per_decision": [
+        2.5156806665715217e-05,
+        2.2634183333138937e-05,
+        2.261945999634918e-05
+      ],
+      "median_warm_seconds": 2.2634183333138937e-05,
+      "responses": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "failures": 0,
+  "sources": {
+    "planning_overhead.py": "59c08f6eceae547825031ba80832e50e490cdc6d29b0a448935fd57681fca88a",
+    "certification_policy.py": "db942ebadfe28b3be9c8f69c244086ae3399777568b557f95bb927a475d983cc",
+    "scaling_study.py": "12f5affd146e6f69462222ab77b589520a4d0e190b8584273781a7aa1a6f10ed",
+    "budget_game.py": "74e2818c8faafcf8327a1628e5ef611d7a748c35caa336b1e31b4cb2325d3459"
+  }
+}

@@ -1,0 +1,605 @@
+{
+  "protocol": "18 added cases: k=2,4,6; q=(k/2,k/2,3k/2,3k/2); stratum sizes k-1 and 3k-1; total positives 2k-1, matching the symmetric quota cases. Budgets 1,2,4 and prices (1,1),(2,1). Same timing/memory/instrumentation protocol as scaling_study.py.",
+  "cases": [
+    {
+      "q": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "N": 6,
+      "shape": "unequal_strata",
+      "budget": 1,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.0027361399988876656,
+        0.0021841510006197495,
+        0.0024004150000109803
+      ],
+      "median_seconds": 0.0024004150000109803,
+      "peak_python_bytes": 57744,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 388,
+        "constructed_pieces_total": 438,
+        "max_intermediate_pieces": 3,
+        "max_stored_numerator_bits": 5,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 65,
+        "nonterminal_state_budget_pairs": 17,
+        "stored_value_pieces": 73
+      }
+    },
+    {
+      "q": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "N": 6,
+      "shape": "unequal_strata",
+      "budget": 1,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.0024662449995958013,
+        0.002507536999473814,
+        0.0024126940006681252
+      ],
+      "median_seconds": 0.0024662449995958013,
+      "peak_python_bytes": 57976,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 388,
+        "constructed_pieces_total": 448,
+        "max_intermediate_pieces": 3,
+        "max_stored_numerator_bits": 5,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 65,
+        "nonterminal_state_budget_pairs": 17,
+        "stored_value_pieces": 74
+      }
+    },
+    {
+      "q": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "N": 6,
+      "shape": "unequal_strata",
+      "budget": 2,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.004232376999425469,
+        0.004262792999725207,
+        0.004107490000023972
+      ],
+      "median_seconds": 0.004232376999425469,
+      "peak_python_bytes": 83184,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 612,
+        "constructed_pieces_total": 739,
+        "max_intermediate_pieces": 3,
+        "max_stored_numerator_bits": 6,
+        "max_stored_denominator_bits": 5,
+        "state_budget_pairs": 93,
+        "nonterminal_state_budget_pairs": 23,
+        "stored_value_pieces": 108
+      }
+    },
+    {
+      "q": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "N": 6,
+      "shape": "unequal_strata",
+      "budget": 2,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.006608546998904785,
+        0.004380880000098841,
+        0.008055400001467206
+      ],
+      "median_seconds": 0.006608546998904785,
+      "peak_python_bytes": 84768,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 612,
+        "constructed_pieces_total": 793,
+        "max_intermediate_pieces": 4,
+        "max_stored_numerator_bits": 5,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 93,
+        "nonterminal_state_budget_pairs": 23,
+        "stored_value_pieces": 114
+      }
+    },
+    {
+      "q": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "N": 6,
+      "shape": "unequal_strata",
+      "budget": 4,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.005671488999723806,
+        0.005619170999125345,
+        0.005680082000253606
+      ],
+      "median_seconds": 0.005671488999723806,
+      "peak_python_bytes": 108560,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 837,
+        "constructed_pieces_total": 1037,
+        "max_intermediate_pieces": 3,
+        "max_stored_numerator_bits": 4,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 125,
+        "nonterminal_state_budget_pairs": 27,
+        "stored_value_pieces": 147
+      }
+    },
+    {
+      "q": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "N": 6,
+      "shape": "unequal_strata",
+      "budget": 4,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.008223030999943148,
+        0.007787728000039351,
+        0.007720126999629429
+      ],
+      "median_seconds": 0.007787728000039351,
+      "peak_python_bytes": 114448,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 837,
+        "constructed_pieces_total": 1263,
+        "max_intermediate_pieces": 4,
+        "max_stored_numerator_bits": 6,
+        "max_stored_denominator_bits": 5,
+        "state_budget_pairs": 125,
+        "nonterminal_state_budget_pairs": 27,
+        "stored_value_pieces": 167
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        6,
+        6
+      ],
+      "N": 14,
+      "shape": "unequal_strata",
+      "budget": 1,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.04165679200013983,
+        0.040336768000997836,
+        0.041461286000412656
+      ],
+      "median_seconds": 0.041461286000412656,
+      "peak_python_bytes": 600048,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 5989,
+        "constructed_pieces_total": 7547,
+        "max_intermediate_pieces": 4,
+        "max_stored_numerator_bits": 9,
+        "max_stored_denominator_bits": 8,
+        "state_budget_pairs": 671,
+        "nonterminal_state_budget_pairs": 287,
+        "stored_value_pieces": 826
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        6,
+        6
+      ],
+      "N": 14,
+      "shape": "unequal_strata",
+      "budget": 1,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.04386008899928129,
+        0.04395682299946202,
+        0.04346838999845204
+      ],
+      "median_seconds": 0.04386008899928129,
+      "peak_python_bytes": 607232,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 5989,
+        "constructed_pieces_total": 7832,
+        "max_intermediate_pieces": 7,
+        "max_stored_numerator_bits": 11,
+        "max_stored_denominator_bits": 8,
+        "state_budget_pairs": 671,
+        "nonterminal_state_budget_pairs": 287,
+        "stored_value_pieces": 847
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        6,
+        6
+      ],
+      "N": 14,
+      "shape": "unequal_strata",
+      "budget": 2,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.11679046199969889,
+        0.11293838799974765,
+        0.1105018239995843
+      ],
+      "median_seconds": 0.11293838799974765,
+      "peak_python_bytes": 901032,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 10141,
+        "constructed_pieces_total": 15477,
+        "max_intermediate_pieces": 9,
+        "max_stored_numerator_bits": 11,
+        "max_stored_denominator_bits": 8,
+        "state_budget_pairs": 1002,
+        "nonterminal_state_budget_pairs": 426,
+        "stored_value_pieces": 1389
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        6,
+        6
+      ],
+      "N": 14,
+      "shape": "unequal_strata",
+      "budget": 2,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.11305161199925351,
+        0.11400774899993849,
+        0.121433263999279
+      ],
+      "median_seconds": 0.11400774899993849,
+      "peak_python_bytes": 932688,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 10141,
+        "constructed_pieces_total": 16541,
+        "max_intermediate_pieces": 13,
+        "max_stored_numerator_bits": 12,
+        "max_stored_denominator_bits": 9,
+        "state_budget_pairs": 1002,
+        "nonterminal_state_budget_pairs": 426,
+        "stored_value_pieces": 1456
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        6,
+        6
+      ],
+      "N": 14,
+      "shape": "unequal_strata",
+      "budget": 4,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.23674015700089512,
+        0.2599771740005963,
+        0.2592558859996643
+      ],
+      "median_seconds": 0.2592558859996643,
+      "peak_python_bytes": 1368936,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 17855,
+        "constructed_pieces_total": 31711,
+        "max_intermediate_pieces": 15,
+        "max_stored_numerator_bits": 13,
+        "max_stored_denominator_bits": 10,
+        "state_budget_pairs": 1626,
+        "nonterminal_state_budget_pairs": 676,
+        "stored_value_pieces": 2446
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        6,
+        6
+      ],
+      "N": 14,
+      "shape": "unequal_strata",
+      "budget": 4,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.2775908570001775,
+        0.28207152399954794,
+        0.284843206000005
+      ],
+      "median_seconds": 0.28207152399954794,
+      "peak_python_bytes": 1493424,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 17855,
+        "constructed_pieces_total": 35961,
+        "max_intermediate_pieces": 22,
+        "max_stored_numerator_bits": 13,
+        "max_stored_denominator_bits": 11,
+        "state_budget_pairs": 1626,
+        "nonterminal_state_budget_pairs": 676,
+        "stored_value_pieces": 2724
+      }
+    },
+    {
+      "q": [
+        3,
+        3,
+        9,
+        9
+      ],
+      "N": 22,
+      "shape": "unequal_strata",
+      "budget": 1,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.21599759700075083,
+        0.2256419339992135,
+        0.21855223899910925
+      ],
+      "median_seconds": 0.21855223899910925,
+      "peak_python_bytes": 2389728,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 29716,
+        "constructed_pieces_total": 38686,
+        "max_intermediate_pieces": 6,
+        "max_stored_numerator_bits": 16,
+        "max_stored_denominator_bits": 14,
+        "state_budget_pairs": 2753,
+        "nonterminal_state_budget_pairs": 1457,
+        "stored_value_pieces": 3563
+      }
+    },
+    {
+      "q": [
+        3,
+        3,
+        9,
+        9
+      ],
+      "N": 22,
+      "shape": "unequal_strata",
+      "budget": 1,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.25288065200038545,
+        0.24977154100088228,
+        0.2866498909988877
+      ],
+      "median_seconds": 0.25288065200038545,
+      "peak_python_bytes": 2411864,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 29716,
+        "constructed_pieces_total": 39414,
+        "max_intermediate_pieces": 13,
+        "max_stored_numerator_bits": 17,
+        "max_stored_denominator_bits": 13,
+        "state_budget_pairs": 2753,
+        "nonterminal_state_budget_pairs": 1457,
+        "stored_value_pieces": 3600
+      }
+    },
+    {
+      "q": [
+        3,
+        3,
+        9,
+        9
+      ],
+      "N": 22,
+      "shape": "unequal_strata",
+      "budget": 2,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.5846603600002709,
+        0.5783796300001995,
+        0.5994820979994984
+      ],
+      "median_seconds": 0.5846603600002709,
+      "peak_python_bytes": 3348016,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 50704,
+        "constructed_pieces_total": 84039,
+        "max_intermediate_pieces": 14,
+        "max_stored_numerator_bits": 16,
+        "max_stored_denominator_bits": 14,
+        "state_budget_pairs": 4125,
+        "nonterminal_state_budget_pairs": 2181,
+        "stored_value_pieces": 6290
+      }
+    },
+    {
+      "q": [
+        3,
+        3,
+        9,
+        9
+      ],
+      "N": 22,
+      "shape": "unequal_strata",
+      "budget": 2,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.6500933549996262,
+        0.6687178140000469,
+        0.6408367340009136
+      ],
+      "median_seconds": 0.6500933549996262,
+      "peak_python_bytes": 3489896,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 50704,
+        "constructed_pieces_total": 88571,
+        "max_intermediate_pieces": 17,
+        "max_stored_numerator_bits": 17,
+        "max_stored_denominator_bits": 13,
+        "state_budget_pairs": 4125,
+        "nonterminal_state_budget_pairs": 2181,
+        "stored_value_pieces": 6565
+      }
+    },
+    {
+      "q": [
+        3,
+        3,
+        9,
+        9
+      ],
+      "N": 22,
+      "shape": "unequal_strata",
+      "budget": 4,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        1.7448266299998068,
+        1.7458494060010707,
+        1.7524911939999583
+      ],
+      "median_seconds": 1.7458494060010707,
+      "peak_python_bytes": 6092392,
+      "root_pieces": 3,
+      "metrics": {
+        "constructed_curves": 91954,
+        "constructed_pieces_total": 211461,
+        "max_intermediate_pieces": 46,
+        "max_stored_numerator_bits": 19,
+        "max_stored_denominator_bits": 15,
+        "state_budget_pairs": 6829,
+        "nonterminal_state_budget_pairs": 3591,
+        "stored_value_pieces": 13338
+      }
+    },
+    {
+      "q": [
+        3,
+        3,
+        9,
+        9
+      ],
+      "N": 22,
+      "shape": "unequal_strata",
+      "budget": 4,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        2.196963396998399,
+        2.149869855000361,
+        2.1410491799997544
+      ],
+      "median_seconds": 2.149869855000361,
+      "peak_python_bytes": 6613864,
+      "root_pieces": 3,
+      "metrics": {
+        "constructed_curves": 91954,
+        "constructed_pieces_total": 237488,
+        "max_intermediate_pieces": 42,
+        "max_stored_numerator_bits": 19,
+        "max_stored_denominator_bits": 16,
+        "state_budget_pairs": 6829,
+        "nonterminal_state_budget_pairs": 3591,
+        "stored_value_pieces": 14737
+      }
+    }
+  ],
+  "failures": 0,
+  "sources": {
+    "stratum_balance_extension.py": "f88cbac7fe997b5f70dae4dad247b1ce119bb55c89da321726b658ad59ea2d3c",
+    "scaling_study.py": "12f5affd146e6f69462222ab77b589520a4d0e190b8584273781a7aa1a6f10ed",
+    "budget_game.py": "74e2818c8faafcf8327a1628e5ef611d7a748c35caa336b1e31b4cb2325d3459"
+  }
+}

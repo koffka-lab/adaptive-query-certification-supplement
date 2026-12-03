@@ -1,0 +1,1200 @@
+{
+  "protocol": "36-case factorial; k=2,4,6; balanced (k,k,k,k), unbalanced (1,2k-1,k,k); budgets 1,2,4; prices (1,1),(2,1). Three fresh-cache timed runs; separate tracemalloc and metrics runs. Stored rational bits exclude temporary Fraction arithmetic operands.",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cases": [
+    {
+      "q": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "balanced",
+      "budget": 1,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.0054054930005804636,
+        0.006333998000627616,
+        0.004222325000228011
+      ],
+      "median_seconds": 0.0054054930005804636,
+      "peak_python_bytes": 92648,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 677,
+        "constructed_pieces_total": 791,
+        "max_intermediate_pieces": 2,
+        "max_stored_numerator_bits": 5,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 95,
+        "nonterminal_state_budget_pairs": 31,
+        "stored_value_pieces": 110
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "balanced",
+      "budget": 1,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.004631339999832562,
+        0.004625069999747211,
+        0.004895267000392778
+      ],
+      "median_seconds": 0.004631339999832562,
+      "peak_python_bytes": 92704,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 677,
+        "constructed_pieces_total": 820,
+        "max_intermediate_pieces": 3,
+        "max_stored_numerator_bits": 5,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 95,
+        "nonterminal_state_budget_pairs": 31,
+        "stored_value_pieces": 111
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "balanced",
+      "budget": 2,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.008419822999712778,
+        0.01162255600138451,
+        0.010580689999187598
+      ],
+      "median_seconds": 0.010580689999187598,
+      "peak_python_bytes": 133640,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 1085,
+        "constructed_pieces_total": 1404,
+        "max_intermediate_pieces": 2,
+        "max_stored_numerator_bits": 5,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 138,
+        "nonterminal_state_budget_pairs": 42,
+        "stored_value_pieces": 167
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "balanced",
+      "budget": 2,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.01387708400034171,
+        0.01035435999983747,
+        0.010602602998915245
+      ],
+      "median_seconds": 0.010602602998915245,
+      "peak_python_bytes": 137488,
+      "root_pieces": 5,
+      "metrics": {
+        "constructed_curves": 1085,
+        "constructed_pieces_total": 1565,
+        "max_intermediate_pieces": 6,
+        "max_stored_numerator_bits": 5,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 138,
+        "nonterminal_state_budget_pairs": 42,
+        "stored_value_pieces": 186
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "balanced",
+      "budget": 4,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.011719582000296214,
+        0.012391442000080133,
+        0.013069790998997632
+      ],
+      "median_seconds": 0.012391442000080133,
+      "peak_python_bytes": 179440,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 1467,
+        "constructed_pieces_total": 1995,
+        "max_intermediate_pieces": 2,
+        "max_stored_numerator_bits": 4,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 188,
+        "nonterminal_state_budget_pairs": 48,
+        "stored_value_pieces": 231
+      }
+    },
+    {
+      "q": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "balanced",
+      "budget": 4,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.0185795910001616,
+        0.020739016001243726,
+        0.017489253001258476
+      ],
+      "median_seconds": 0.0185795910001616,
+      "peak_python_bytes": 184192,
+      "root_pieces": 4,
+      "metrics": {
+        "constructed_curves": 1467,
+        "constructed_pieces_total": 2379,
+        "max_intermediate_pieces": 5,
+        "max_stored_numerator_bits": 6,
+        "max_stored_denominator_bits": 5,
+        "state_budget_pairs": 188,
+        "nonterminal_state_budget_pairs": 48,
+        "stored_value_pieces": 259
+      }
+    },
+    {
+      "q": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "unbalanced",
+      "budget": 1,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.0035808609991363483,
+        0.0031456569995498285,
+        0.003694062001159182
+      ],
+      "median_seconds": 0.0035808609991363483,
+      "peak_python_bytes": 73640,
+      "root_pieces": 4,
+      "metrics": {
+        "constructed_curves": 513,
+        "constructed_pieces_total": 599,
+        "max_intermediate_pieces": 4,
+        "max_stored_numerator_bits": 6,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 79,
+        "nonterminal_state_budget_pairs": 23,
+        "stored_value_pieces": 92
+      }
+    },
+    {
+      "q": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "unbalanced",
+      "budget": 1,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.0037804110015713377,
+        0.003822655000476516,
+        0.0036434849989746
+      ],
+      "median_seconds": 0.0037804110015713377,
+      "peak_python_bytes": 73920,
+      "root_pieces": 3,
+      "metrics": {
+        "constructed_curves": 513,
+        "constructed_pieces_total": 615,
+        "max_intermediate_pieces": 3,
+        "max_stored_numerator_bits": 6,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 79,
+        "nonterminal_state_budget_pairs": 23,
+        "stored_value_pieces": 92
+      }
+    },
+    {
+      "q": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "unbalanced",
+      "budget": 2,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.007467141000233823,
+        0.007327491999603808,
+        0.006939489001524635
+      ],
+      "median_seconds": 0.007327491999603808,
+      "peak_python_bytes": 108160,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 815,
+        "constructed_pieces_total": 1044,
+        "max_intermediate_pieces": 4,
+        "max_stored_numerator_bits": 6,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 114,
+        "nonterminal_state_budget_pairs": 31,
+        "stored_value_pieces": 137
+      }
+    },
+    {
+      "q": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "unbalanced",
+      "budget": 2,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.007519460001276457,
+        0.007788975000948994,
+        0.008175065000614268
+      ],
+      "median_seconds": 0.007788975000948994,
+      "peak_python_bytes": 110728,
+      "root_pieces": 6,
+      "metrics": {
+        "constructed_curves": 815,
+        "constructed_pieces_total": 1138,
+        "max_intermediate_pieces": 6,
+        "max_stored_numerator_bits": 7,
+        "max_stored_denominator_bits": 5,
+        "state_budget_pairs": 114,
+        "nonterminal_state_budget_pairs": 31,
+        "stored_value_pieces": 149
+      }
+    },
+    {
+      "q": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "unbalanced",
+      "budget": 4,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.009642601000450668,
+        0.008905483000489767,
+        0.008523117998265661
+      ],
+      "median_seconds": 0.008905483000489767,
+      "peak_python_bytes": 141024,
+      "root_pieces": 3,
+      "metrics": {
+        "constructed_curves": 1109,
+        "constructed_pieces_total": 1482,
+        "max_intermediate_pieces": 4,
+        "max_stored_numerator_bits": 6,
+        "max_stored_denominator_bits": 4,
+        "state_budget_pairs": 154,
+        "nonterminal_state_budget_pairs": 36,
+        "stored_value_pieces": 190
+      }
+    },
+    {
+      "q": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "N": 6,
+      "shape": "unbalanced",
+      "budget": 4,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.012695437000729726,
+        0.0122759079986281,
+        0.014342603999466519
+      ],
+      "median_seconds": 0.012695437000729726,
+      "peak_python_bytes": 144472,
+      "root_pieces": 6,
+      "metrics": {
+        "constructed_curves": 1109,
+        "constructed_pieces_total": 1722,
+        "max_intermediate_pieces": 6,
+        "max_stored_numerator_bits": 7,
+        "max_stored_denominator_bits": 5,
+        "state_budget_pairs": 154,
+        "nonterminal_state_budget_pairs": 36,
+        "stored_value_pieces": 210
+      }
+    },
+    {
+      "q": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "balanced",
+      "budget": 1,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.07983037500162027,
+        0.0825837539996428,
+        0.0766468520014314
+      ],
+      "median_seconds": 0.07983037500162027,
+      "peak_python_bytes": 926816,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 10485,
+        "constructed_pieces_total": 13501,
+        "max_intermediate_pieces": 5,
+        "max_stored_numerator_bits": 12,
+        "max_stored_denominator_bits": 10,
+        "state_budget_pairs": 1023,
+        "nonterminal_state_budget_pairs": 511,
+        "stored_value_pieces": 1294
+      }
+    },
+    {
+      "q": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "balanced",
+      "budget": 1,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.08290773199951218,
+        0.08230049799931294,
+        0.08254943300016748
+      ],
+      "median_seconds": 0.08254943300016748,
+      "peak_python_bytes": 933688,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 10485,
+        "constructed_pieces_total": 14062,
+        "max_intermediate_pieces": 7,
+        "max_stored_numerator_bits": 13,
+        "max_stored_denominator_bits": 10,
+        "state_budget_pairs": 1023,
+        "nonterminal_state_budget_pairs": 511,
+        "stored_value_pieces": 1335
+      }
+    },
+    {
+      "q": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "balanced",
+      "budget": 2,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.1981000279993168,
+        0.19515860799947404,
+        0.19418129899895575
+      ],
+      "median_seconds": 0.19515860799947404,
+      "peak_python_bytes": 1372264,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 17837,
+        "constructed_pieces_total": 29620,
+        "max_intermediate_pieces": 12,
+        "max_stored_numerator_bits": 12,
+        "max_stored_denominator_bits": 10,
+        "state_budget_pairs": 1530,
+        "nonterminal_state_budget_pairs": 762,
+        "stored_value_pieces": 2305
+      }
+    },
+    {
+      "q": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "balanced",
+      "budget": 2,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.2464303849992575,
+        0.22923361700122769,
+        0.22915438800009724
+      ],
+      "median_seconds": 0.22923361700122769,
+      "peak_python_bytes": 1433960,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 17837,
+        "constructed_pieces_total": 31917,
+        "max_intermediate_pieces": 17,
+        "max_stored_numerator_bits": 14,
+        "max_stored_denominator_bits": 10,
+        "state_budget_pairs": 1530,
+        "nonterminal_state_budget_pairs": 762,
+        "stored_value_pieces": 2450
+      }
+    },
+    {
+      "q": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "balanced",
+      "budget": 4,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.6457916670005943,
+        0.6348021979993064,
+        0.6411368099998072
+      ],
+      "median_seconds": 0.6411368099998072,
+      "peak_python_bytes": 2531232,
+      "root_pieces": 13,
+      "metrics": {
+        "constructed_curves": 31795,
+        "constructed_pieces_total": 76469,
+        "max_intermediate_pieces": 25,
+        "max_stored_numerator_bits": 14,
+        "max_stored_denominator_bits": 11,
+        "state_budget_pairs": 2504,
+        "nonterminal_state_budget_pairs": 1224,
+        "stored_value_pieces": 5035
+      }
+    },
+    {
+      "q": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "balanced",
+      "budget": 4,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.9572355499985861,
+        1.0180879319996166,
+        0.9026658610000595
+      ],
+      "median_seconds": 0.9572355499985861,
+      "peak_python_bytes": 2836296,
+      "root_pieces": 6,
+      "metrics": {
+        "constructed_curves": 31795,
+        "constructed_pieces_total": 89880,
+        "max_intermediate_pieces": 33,
+        "max_stored_numerator_bits": 15,
+        "max_stored_denominator_bits": 12,
+        "state_budget_pairs": 2504,
+        "nonterminal_state_budget_pairs": 1224,
+        "stored_value_pieces": 5812
+      }
+    },
+    {
+      "q": [
+        1,
+        7,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "unbalanced",
+      "budget": 1,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.03852967900093063,
+        0.03930177099937282,
+        0.05426181400071073
+      ],
+      "median_seconds": 0.03930177099937282,
+      "peak_python_bytes": 531512,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 4725,
+        "constructed_pieces_total": 6113,
+        "max_intermediate_pieces": 7,
+        "max_stored_numerator_bits": 12,
+        "max_stored_denominator_bits": 10,
+        "state_budget_pairs": 591,
+        "nonterminal_state_budget_pairs": 223,
+        "stored_value_pieces": 727
+      }
+    },
+    {
+      "q": [
+        1,
+        7,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "unbalanced",
+      "budget": 1,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.04398406099971908,
+        0.04135259399845381,
+        0.042697255999883055
+      ],
+      "median_seconds": 0.042697255999883055,
+      "peak_python_bytes": 545224,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 4725,
+        "constructed_pieces_total": 6587,
+        "max_intermediate_pieces": 8,
+        "max_stored_numerator_bits": 13,
+        "max_stored_denominator_bits": 10,
+        "state_budget_pairs": 591,
+        "nonterminal_state_budget_pairs": 223,
+        "stored_value_pieces": 779
+      }
+    },
+    {
+      "q": [
+        1,
+        7,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "unbalanced",
+      "budget": 2,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.09075524199943175,
+        0.0954014980015927,
+        0.09626808099892514
+      ],
+      "median_seconds": 0.0954014980015927,
+      "peak_python_bytes": 807776,
+      "root_pieces": 3,
+      "metrics": {
+        "constructed_curves": 7983,
+        "constructed_pieces_total": 12776,
+        "max_intermediate_pieces": 10,
+        "max_stored_numerator_bits": 13,
+        "max_stored_denominator_bits": 10,
+        "state_budget_pairs": 882,
+        "nonterminal_state_budget_pairs": 331,
+        "stored_value_pieces": 1225
+      }
+    },
+    {
+      "q": [
+        1,
+        7,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "unbalanced",
+      "budget": 2,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.12147972700040555,
+        0.12222745200051577,
+        0.12740843699975812
+      ],
+      "median_seconds": 0.12222745200051577,
+      "peak_python_bytes": 894800,
+      "root_pieces": 14,
+      "metrics": {
+        "constructed_curves": 7983,
+        "constructed_pieces_total": 15508,
+        "max_intermediate_pieces": 21,
+        "max_stored_numerator_bits": 13,
+        "max_stored_denominator_bits": 11,
+        "state_budget_pairs": 882,
+        "nonterminal_state_budget_pairs": 331,
+        "stored_value_pieces": 1488
+      }
+    },
+    {
+      "q": [
+        1,
+        7,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "unbalanced",
+      "budget": 4,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.22884667499965872,
+        0.2247409930005233,
+        0.2513691280000785
+      ],
+      "median_seconds": 0.22884667499965872,
+      "peak_python_bytes": 1294392,
+      "root_pieces": 3,
+      "metrics": {
+        "constructed_curves": 14041,
+        "constructed_pieces_total": 27485,
+        "max_intermediate_pieces": 24,
+        "max_stored_numerator_bits": 13,
+        "max_stored_denominator_bits": 12,
+        "state_budget_pairs": 1430,
+        "nonterminal_state_budget_pairs": 525,
+        "stored_value_pieces": 2248
+      }
+    },
+    {
+      "q": [
+        1,
+        7,
+        4,
+        4
+      ],
+      "N": 14,
+      "shape": "unbalanced",
+      "budget": 4,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.4617947639999329,
+        0.40929271999993944,
+        0.41500244199960434
+      ],
+      "median_seconds": 0.41500244199960434,
+      "peak_python_bytes": 1769760,
+      "root_pieces": 51,
+      "metrics": {
+        "constructed_curves": 14041,
+        "constructed_pieces_total": 43352,
+        "max_intermediate_pieces": 64,
+        "max_stored_numerator_bits": 14,
+        "max_stored_denominator_bits": 12,
+        "state_budget_pairs": 1430,
+        "nonterminal_state_budget_pairs": 525,
+        "stored_value_pieces": 3484
+      }
+    },
+    {
+      "q": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "balanced",
+      "budget": 1,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.41192455000054906,
+        0.4021833290007635,
+        0.40068444500138867
+      ],
+      "median_seconds": 0.4021833290007635,
+      "peak_python_bytes": 3586552,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 52261,
+        "constructed_pieces_total": 67895,
+        "max_intermediate_pieces": 6,
+        "max_stored_numerator_bits": 20,
+        "max_stored_denominator_bits": 18,
+        "state_budget_pairs": 4319,
+        "nonterminal_state_budget_pairs": 2591,
+        "stored_value_pieces": 5670
+      }
+    },
+    {
+      "q": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "balanced",
+      "budget": 1,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.44236115400053677,
+        0.42660303999946336,
+        0.4198977209998702
+      ],
+      "median_seconds": 0.42660303999946336,
+      "peak_python_bytes": 3656944,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 52261,
+        "constructed_pieces_total": 70212,
+        "max_intermediate_pieces": 9,
+        "max_stored_numerator_bits": 21,
+        "max_stored_denominator_bits": 18,
+        "state_budget_pairs": 4319,
+        "nonterminal_state_budget_pairs": 2591,
+        "stored_value_pieces": 5815
+      }
+    },
+    {
+      "q": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "balanced",
+      "budget": 2,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        1.051641922998897,
+        1.0156698619994131,
+        1.0736184529996535
+      ],
+      "median_seconds": 1.051641922998897,
+      "peak_python_bytes": 5466304,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 89341,
+        "constructed_pieces_total": 150358,
+        "max_intermediate_pieces": 16,
+        "max_stored_numerator_bits": 20,
+        "max_stored_denominator_bits": 18,
+        "state_budget_pairs": 6474,
+        "nonterminal_state_budget_pairs": 3882,
+        "stored_value_pieces": 10257
+      }
+    },
+    {
+      "q": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "balanced",
+      "budget": 2,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        1.1926912760009145,
+        1.2155061789999309,
+        1.2379937099995004
+      ],
+      "median_seconds": 1.2155061789999309,
+      "peak_python_bytes": 5641510,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 89341,
+        "constructed_pieces_total": 162758,
+        "max_intermediate_pieces": 23,
+        "max_stored_numerator_bits": 21,
+        "max_stored_denominator_bits": 18,
+        "state_budget_pairs": 6474,
+        "nonterminal_state_budget_pairs": 3882,
+        "stored_value_pieces": 10968
+      }
+    },
+    {
+      "q": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "balanced",
+      "budget": 4,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        4.367659601999549,
+        4.200410841000121,
+        4.282929849001448
+      ],
+      "median_seconds": 4.282929849001448,
+      "peak_python_bytes": 11037976,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 162755,
+        "constructed_pieces_total": 457983,
+        "max_intermediate_pieces": 47,
+        "max_stored_numerator_bits": 21,
+        "max_stored_denominator_bits": 18,
+        "state_budget_pairs": 10744,
+        "nonterminal_state_budget_pairs": 6424,
+        "stored_value_pieces": 26343
+      }
+    },
+    {
+      "q": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "balanced",
+      "budget": 4,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        5.766666554998665,
+        5.836764562998724,
+        5.720493568000165
+      ],
+      "median_seconds": 5.766666554998665,
+      "peak_python_bytes": 12249856,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 162755,
+        "constructed_pieces_total": 550290,
+        "max_intermediate_pieces": 73,
+        "max_stored_numerator_bits": 22,
+        "max_stored_denominator_bits": 19,
+        "state_budget_pairs": 10744,
+        "nonterminal_state_budget_pairs": 6424,
+        "stored_value_pieces": 31166
+      }
+    },
+    {
+      "q": [
+        1,
+        11,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "unbalanced",
+      "budget": 1,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.1379188700011582,
+        0.1382332029988902,
+        0.13771621600062645
+      ],
+      "median_seconds": 0.1379188700011582,
+      "peak_python_bytes": 1585912,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 16561,
+        "constructed_pieces_total": 22007,
+        "max_intermediate_pieces": 11,
+        "max_stored_numerator_bits": 17,
+        "max_stored_denominator_bits": 15,
+        "state_budget_pairs": 1919,
+        "nonterminal_state_budget_pairs": 791,
+        "stored_value_pieces": 2424
+      }
+    },
+    {
+      "q": [
+        1,
+        11,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "unbalanced",
+      "budget": 1,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.1847065299989481,
+        0.168754414000432,
+        0.17179341300106898
+      ],
+      "median_seconds": 0.17179341300106898,
+      "peak_python_bytes": 1685152,
+      "root_pieces": 2,
+      "metrics": {
+        "constructed_curves": 16561,
+        "constructed_pieces_total": 24941,
+        "max_intermediate_pieces": 11,
+        "max_stored_numerator_bits": 18,
+        "max_stored_denominator_bits": 16,
+        "state_budget_pairs": 1919,
+        "nonterminal_state_budget_pairs": 791,
+        "stored_value_pieces": 2720
+      }
+    },
+    {
+      "q": [
+        1,
+        11,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "unbalanced",
+      "budget": 2,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        0.368832742999075,
+        0.39371852399926865,
+        0.3583665750011278
+      ],
+      "median_seconds": 0.368832742999075,
+      "peak_python_bytes": 2391296,
+      "root_pieces": 3,
+      "metrics": {
+        "constructed_curves": 28151,
+        "constructed_pieces_total": 48542,
+        "max_intermediate_pieces": 21,
+        "max_stored_numerator_bits": 18,
+        "max_stored_denominator_bits": 15,
+        "state_budget_pairs": 2874,
+        "nonterminal_state_budget_pairs": 1183,
+        "stored_value_pieces": 4268
+      }
+    },
+    {
+      "q": [
+        1,
+        11,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "unbalanced",
+      "budget": 2,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        0.5892237780008145,
+        0.5686357750000752,
+        0.559479427000042
+      ],
+      "median_seconds": 0.5686357750000752,
+      "peak_python_bytes": 2975976,
+      "root_pieces": 3,
+      "metrics": {
+        "constructed_curves": 28151,
+        "constructed_pieces_total": 64812,
+        "max_intermediate_pieces": 32,
+        "max_stored_numerator_bits": 20,
+        "max_stored_denominator_bits": 17,
+        "state_budget_pairs": 2874,
+        "nonterminal_state_budget_pairs": 1183,
+        "stored_value_pieces": 5600
+      }
+    },
+    {
+      "q": [
+        1,
+        11,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "unbalanced",
+      "budget": 4,
+      "prices": [
+        "1",
+        "1"
+      ],
+      "seconds": [
+        1.105585205999887,
+        1.169422728000427,
+        1.0930384200000844
+      ],
+      "median_seconds": 1.105585205999887,
+      "peak_python_bytes": 4394784,
+      "root_pieces": 5,
+      "metrics": {
+        "constructed_curves": 50873,
+        "constructed_pieces_total": 121622,
+        "max_intermediate_pieces": 48,
+        "max_stored_numerator_bits": 19,
+        "max_stored_denominator_bits": 17,
+        "state_budget_pairs": 4750,
+        "nonterminal_state_budget_pairs": 1945,
+        "stored_value_pieces": 8790
+      }
+    },
+    {
+      "q": [
+        1,
+        11,
+        6,
+        6
+      ],
+      "N": 22,
+      "shape": "unbalanced",
+      "budget": 4,
+      "prices": [
+        "2",
+        "1"
+      ],
+      "seconds": [
+        2.823649309000757,
+        2.6349364390007395,
+        2.520533527000225
+      ],
+      "median_seconds": 2.6349364390007395,
+      "peak_python_bytes": 6414160,
+      "root_pieces": 25,
+      "metrics": {
+        "constructed_curves": 50873,
+        "constructed_pieces_total": 232033,
+        "max_intermediate_pieces": 109,
+        "max_stored_numerator_bits": 20,
+        "max_stored_denominator_bits": 17,
+        "state_budget_pairs": 4750,
+        "nonterminal_state_budget_pairs": 1945,
+        "stored_value_pieces": 16222
+      }
+    }
+  ],
+  "failures": 0,
+  "sources": {
+    "scaling_study.py": "12f5affd146e6f69462222ab77b589520a4d0e190b8584273781a7aa1a6f10ed",
+    "budget_game.py": "74e2818c8faafcf8327a1628e5ef611d7a748c35caa336b1e31b4cb2325d3459"
+  }
+}
